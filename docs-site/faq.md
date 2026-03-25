@@ -8,7 +8,7 @@ azlin is a CLI tool for provisioning and managing Azure Ubuntu VMs for developme
 
 ### What language is azlin written in?
 
-azlin is written in Rust (current version 2.6.17), providing 75-85x faster startup than the original Python implementation. A Python bridge (`azlin-py`) is still available for backward compatibility.
+azlin is written in Rust, providing 75-85x faster startup than the original Python implementation. A Python bridge (`azlin-py`) is still available for backward compatibility.
 
 ### How much does it cost?
 
