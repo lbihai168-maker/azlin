@@ -179,7 +179,7 @@ Auto-stop idle VMs and manage quotas.
 - **Written in**: Rust (with Python bridge for backward compatibility)
 - **Repository**: [rysweet/azlin](https://github.com/rysweet/azlin)
 - **Releases**: [GitHub Releases](https://github.com/rysweet/azlin/releases)
-- **Version**: 2.6.17
+- **Version**: 2.6.24
 
 ---
 
